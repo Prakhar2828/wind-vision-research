@@ -1,0 +1,54 @@
+{
+  "path_relative_to_master": "11_RAW_SOURCE_SNAPSHOTS/GOOGLE_DRIVE/CLFM_Research_Results/physicsnemo_proposal_reproduction/evidence/fullscale_physicsnemo_training/final_completion_20261108_v1/cell19_stochastic_spectral_baseline_v1/spectral_gaussian_model_v1.npz",
+  "sha256": "c4513271ba594b53bf9902ec483cbb8c2dc26f7dde2d000551f018a2a58fe313",
+  "expected_sha256": "c4513271ba594b53bf9902ec483cbb8c2dc26f7dde2d000551f018a2a58fe313",
+  "matched": true,
+  "arrays": {
+    "mean_fft": {
+      "shape": [
+        129,
+        100
+      ],
+      "dtype": "complex64"
+    },
+    "covariance_sqrt_factors": {
+      "shape": [
+        129,
+        100,
+        100
+      ],
+      "dtype": "complex64"
+    },
+    "training_height_profile_mps": {
+      "shape": [
+        100
+      ],
+      "dtype": "float32"
+    },
+    "xyz": {
+      "shape": [
+        100,
+        3
+      ],
+      "dtype": "float32"
+    },
+    "t_grid": {
+      "shape": [
+        256
+      ],
+      "dtype": "float32"
+    },
+    "train_indices": {
+      "shape": [
+        448
+      ],
+      "dtype": "int64"
+    },
+    "development_indices": {
+      "shape": [
+        64
+      ],
+      "dtype": "int64"
+    }
+  }
+}

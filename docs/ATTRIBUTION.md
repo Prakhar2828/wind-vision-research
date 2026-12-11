@@ -1,0 +1,7 @@
+# Attribution and licensing
+
+Prakhar Pandey authored the Wind VISION software and led the PhysicsNeMo investigation. James E. Warner was principal investigator. OpenAI Codex assisted with implementation, figures and writing. The human author retains responsibility for scientific and editorial verification.
+
+The independently authored software, including original notebook code, is licensed under [BSD-3-Clause](../LICENSE). Researcher-owned scientific documents and figures are copyright 2026 Prakhar Pandey and licensed under [Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/). Attribute the author, identify changes and retain the license reference. The release makes its numerical records, models and checkpoints publicly available. The software and document grants apply to the respective categories identified above. Preserve existing third-party notices and terms for incorporated material.
+
+Warner and colleagues' foundational C-LFM research is credited in the manuscript. The data inventory pins the original source revision. NVIDIA PhysicsNeMo and PyTorch were used in the historical integration. NumPy, h5py, Torch and document-build dependencies retain their own terms. Fonts are supplied separately for document builds. [C-LFM paper](https://arxiv.org/abs/2505.13007v2) · [NASA implementation](https://github.com/nasa/random_field_c-lfm) · [NVIDIA PhysicsNeMo](https://github.com/NVIDIA/physicsnemo) · [Software citation](../CITATION.cff)

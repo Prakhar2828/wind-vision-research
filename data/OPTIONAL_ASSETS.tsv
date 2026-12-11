@@ -1,0 +1,21 @@
+artifact	local locator	status	sha256 or recorded boundary
+Portable model or example	release/windvision-reviewed-internal-v6/model/model_manifest.json	Included in portable archive	3c2a6e2d16ac7843e88e6253030396cab120a84c31f4d63115ebae654f526837
+Portable model or example	release/windvision-reviewed-internal-v6/model/spectral_model.npz	Included in portable archive	dc9aa92a3b77d0087a5b55691c15727fed1990a68e24750cd178ab816ffc5bc3
+Portable model or example	release/windvision-reviewed-internal-v6/model/example_observations.npz	Included in portable archive	da0ca28a631f8d18f6ecf2e0453313ddd8e44e63b873f2595bcc2ad03d76db6b
+Portable model or example	release/windvision-reviewed-internal-v6/model/example_reconstruction.npz	Included in portable archive	0bf98b1259691e5edfc9df72780092f14bd2930db271ec2ee61bcce2352a5ab3
+Portable model or example	release/windvision-reviewed-internal-v6/model/portable_smoke_test.json	Included in portable archive	a83a2c77c29821faaf7ed5ef7a5d030d20f48f481aaf79be97e299b9d56a2735
+Calibration export	experiments/phase-a/calibration-20261207-153216/frozen_predictions.npz	Included in wind-records archive	f1138b55dae02c81be26b8ea9519197360d0459bfd79d600cf2b9de6b19c82a1
+Calibration export	experiments/phase-a/calibration-20261207-153216/calibration_field_data.npz	Included in wind-records archive	021a863b72dd7185dee28705b3ef63247288c5fba05f8e690e96766f3ea8ff6f
+Wind512	APPROVED_ARCHIVE/11_RAW_SOURCE_SNAPSHOTS/GOOGLE_DRIVE/CLFM_Research_Results/physicsnemo_proposal_reproduction/evidence/w1_e54_vae_training_ablation_20261104/inputs/W1_E54_TRAIN_ONLY_512_SEED_540054.hdf5	Local processing permission only; withheld	a3c424b15b96a76171c29dd9b2cb9d033fd85c7a5d58c07a28d6f9816542f1d4
+Prior Cell 19	APPROVED_ARCHIVE/11_RAW_SOURCE_SNAPSHOTS/GOOGLE_DRIVE/CLFM_Research_Results/physicsnemo_proposal_reproduction/evidence/fullscale_physicsnemo_training/final_completion_20261108_v1/cell19_stochastic_spectral_baseline_v1/spectral_gaussian_model_v1.npz	Local processing permission only; withheld	c4513271ba594b53bf9902ec483cbb8c2dc26f7dde2d000551f018a2a58fe313
+Historical integration notebook	notebooks/Wind_VISION_PhysicsNeMo_Day1.ipynb	Source-only derivative in notebook-sources archive	See SUPPLEMENT_MEMBERS.tsv for derivative digest
+Historical integration notebook	notebooks/Wind_VISION_PhysicsNeMo_Audited.ipynb	Source-only derivative in notebook-sources archive	See SUPPLEMENT_MEMBERS.tsv for derivative digest
+Historical integration notebook	notebooks/Wind_VISION_PhysicsNeMo_FINAL_COMPLETION_20261108.ipynb	Source-only derivative in notebook-sources archive	See SUPPLEMENT_MEMBERS.tsv for derivative digest
+Historical integration notebook	notebooks/Colab_Pro_Day0_CLFM.ipynb	Source-only derivative in notebook-sources archive	See SUPPLEMENT_MEMBERS.tsv for derivative digest
+Original upstream C-LFM and legacy checkpoints	src/clfm/ and controlled historical archive	Upstream retrieval and historical archive	No established redistribution grant
+Full field and timing records	referee-response/results/ and v6/evidence/	See wind-records and compute-records archives	Existing manifests apply
+Frozen 872-field evaluation and other sealed data	Controlled archive	Excluded; unopened	No access
+Sensitive runtime material	Credentials, user configuration, cached environments and unreviewed notebook outputs	Excluded	No access or transfer
+Frozen v6 evidence	release/windvision-reviewed-internal-v6/evidence/calibration-20261207-153216/calibration_config.json	Included in wind-records archive	add5c17364bc92697b417c2435329979e64e921411e5402385a62e55b4ec484f
+Frozen v6 evidence	release/windvision-reviewed-internal-v6/evidence/calibration-20261207-153216/calibration_summary.json	Included in wind-records archive	a15cf145986d8db69ca56efe863c9d3be7127fd50514f8f463e88a31dd05d098
+Frozen v6 evidence	release/windvision-reviewed-internal-v6/experiments/phase-a/noise-aware-retrospective-001.json	Included in wind-records archive	0916cdea1b88afb18bdb85455c8e7b5a398c4847dd4956fe362a8fe03626ef79

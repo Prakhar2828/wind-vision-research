@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "windvision"
+version = "0.4.2"
+description = "Observation-conditioned wind reconstruction and historical spectral replay"
+requires-python = ">=3.10"
+dependencies = ["numpy>=2.0,<3", "h5py>=3.10,<4"]
+
+[project.optional-dependencies]
+replay = ["torch>=2.6,<3"]
+accelerator = ["torch>=2.6,<3"]
+
+[project.scripts]
+windvision = "windvision.cli:main"
+windvision-predict = "windvision.portable_cli:main"
+windvision-benchmark = "windvision.benchmark:main"
+windvision-confirm = "windvision.confirmation:main"
+windvision-app = "windvision.app:main"
+windvision-components = "windvision.performance:main"
+windvision-architecture = "windvision.architecture:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["windvision*"]
+
+[tool.setuptools.package-data]
+windvision = ["inputs.json", "app.html", "app.js", "app.css"]

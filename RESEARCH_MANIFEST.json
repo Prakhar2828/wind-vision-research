@@ -1,0 +1,868 @@
+{
+  "schema_version": 1,
+  "status": "Public research release",
+  "library_version": "0.4.2",
+  "source_packet": "Wind_VISION_Researcher_Handoff_Candidate.zip",
+  "source_packet_sha256": "8744515f6e61cc77fb1817f09a7b3bf1b76bb5f534d915febe6c59cb9646dc43",
+  "files": [
+    {
+      "path": ".github/workflows/verify.yml",
+      "sha256": "030bf31d5e340f98c34de84d64ddf10cf23762cebec4d8820e1a4b343bc2b29a",
+      "bytes": 643,
+      "origin": "canonical repository preparation"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "9aa111d135aa9c846a193fda983ee1102a283f43a5821ad5de1552e96ed70843",
+      "bytes": 84,
+      "origin": "canonical repository preparation"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "1333b8779258d8c5bd310b68146236ee6984c7df6dcbe3b52cf382ca66536336",
+      "bytes": 876,
+      "origin": "canonical repository preparation",
+      "linked_snapshot_sha256": "b5f46a88300dabb5fa920644818164a926f193e0f5144488d53caf44b81e369a"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "696f788a44ebb591dbf8d5689a901ae8a5e48ccc86ad41c52c75b11b7875f8dd",
+      "bytes": 774,
+      "origin": "canonical repository preparation",
+      "linked_snapshot_sha256": "5b67b1788311371214d1dd9f370072228a02cf10c51f02b90f890182ca1db822"
+    },
+    {
+      "path": "LICENSE",
+      "origin": "public release preparation",
+      "sha256": "a3e97d5352e3d6f02010779bb595464c07e27db9127e7623dbce7fc3ff784487",
+      "bytes": 1484
+    },
+    {
+      "path": "README.md",
+      "sha256": "f9a2c38b947255981200325cd6c16beb6296d92f294536547d1de95f9f2d2246",
+      "bytes": 7281,
+      "origin": "supplement linkage in linked-v1 revision",
+      "parent_sha256": "11af96fb0cd98ae3ecfe264b8588a727f4eb0891ad45f759515c4c07819639ee",
+      "linked_snapshot_sha256": "0755b320317a5e937ab5c6b7e9dd097577906e89b18b05322ca9dc04d2a23b3f"
+    },
+    {
+      "path": "archive/README.md",
+      "sha256": "65eb6f1fa0a87d8e54d43a2b63b99cc33d26ada672a698038a50d2469250c17d",
+      "bytes": 1993,
+      "origin": "canonical repository preparation",
+      "linked_snapshot_sha256": "7531794a6cc5a47122653dfb2e7ed0f019b87fcf53b6fa13be526b9b9191d39b"
+    },
+    {
+      "path": "artifacts/wheels/windvision-0.4.2-py3-none-any.whl",
+      "sha256": "8a2709e03dd56c48da6bdef0d05bc5a92503de3da170bf5a9f6bd820a70f9bbe",
+      "bytes": 44396,
+      "source_member": "toolkit/dist/windvision-0.4.2-py3-none-any.whl",
+      "source_sha256": "8a2709e03dd56c48da6bdef0d05bc5a92503de3da170bf5a9f6bd820a70f9bbe",
+      "change": "unchanged"
+    },
+    {
+      "path": "benchmarks/benchmark_stochastic.py",
+      "sha256": "a08b94736e1602cd7757e576938ca1a73d2c47930bb5e28f82df1fb997cb03a6",
+      "bytes": 10449,
+      "source_member": "toolkit/tools/benchmark_stochastic.py",
+      "source_sha256": "a08b94736e1602cd7757e576938ca1a73d2c47930bb5e28f82df1fb997cb03a6",
+      "change": "unchanged"
+    },
+    {
+      "path": "benchmarks/diagnose_portable_precision.py",
+      "sha256": "1babac8491a6f68304aad761961e9c20c86e099fce240d6b62acfb2b1096fea7",
+      "bytes": 8439,
+      "source_member": "toolkit/tools/diagnose_portable_precision.py",
+      "source_sha256": "1babac8491a6f68304aad761961e9c20c86e099fce240d6b62acfb2b1096fea7",
+      "change": "unchanged"
+    },
+    {
+      "path": "configs/index.json",
+      "sha256": "961b9bc76bf162001995900844567243d1f1c9f920373b366865c49e1aea6e4a",
+      "bytes": 1687,
+      "origin": "canonical repository preparation"
+    },
+    {
+      "path": "data/OPTIONAL_ASSETS.tsv",
+      "sha256": "7dfb811c4b259982b89646bc6b2d96927d7c23cc26e7dd967fb038164100ddc2",
+      "bytes": 4000,
+      "source_member": "docs/OPTIONAL_ASSETS.tsv",
+      "source_sha256": "7e760aeb63e495ae076c90edb06fd2fa9eb97c3508e3885a2fa9fc953c559e7c",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "7e760aeb63e495ae076c90edb06fd2fa9eb97c3508e3885a2fa9fc953c559e7c"
+    },
+    {
+      "path": "data/README.md",
+      "sha256": "f8abffcb5abe224c692838ea1195cbdc3655a7e0c75c19a1601034d16b74a0b0",
+      "bytes": 6794,
+      "origin": "supplement linkage in linked-v1 revision",
+      "parent_sha256": "5b5455015bdb7e5a7356921667eb7dd42da4af2410d7845525ff190ef77cd75e",
+      "linked_snapshot_sha256": "515076b6a337767e5fedfd701144d452a38decad51de04bb70949d0807f0b49f"
+    },
+    {
+      "path": "data/SUPPLEMENT_MEMBERS.tsv",
+      "origin": "public release preparation",
+      "sha256": "df7e144017de23bd4e0371bc32ac08514d0634438b39aaa71cc6cc91c0b2252d",
+      "bytes": 17374
+    },
+    {
+      "path": "docs/ACCEPTANCE.md",
+      "sha256": "1b50d4491a89defeeac35b498390c5f0a0729e37a9bedc9b7f16fb754699c673",
+      "bytes": 4298,
+      "origin": "canonical repository preparation",
+      "linked_snapshot_sha256": "d32e360549cf80d82a9710116c6d1febcfc4c7078c06663f09b2c08595a7e7b0"
+    },
+    {
+      "path": "docs/ATTRIBUTION.md",
+      "sha256": "c3e2403d1633e61a24ab56313a3998b11c8f930ce17f2381aad61e24d83cda40",
+      "bytes": 1500,
+      "source_member": "docs/ATTRIBUTION.md",
+      "source_sha256": "2b4ee9f8b6500bcb6b45add050c059b7a5965debbd7f4f26526bf0fb174613e5",
+      "change": "repository presentation or path adaptation",
+      "linked_snapshot_sha256": "bb1c54044eac48bac993d50e77f72465b762864e679842fd9a95756bcff5168d"
+    },
+    {
+      "path": "docs/EXPERIMENTS.md",
+      "sha256": "6270c188a9dc35cf018a1015da07a0bb0691d7c5a0b860879b7193d088d5060c",
+      "bytes": 6742,
+      "origin": "supplement linkage in linked-v1 revision",
+      "parent_sha256": "f6505414a75a3d5915dd2e23537ba980f579741ce545665681bc9db22ab26df2",
+      "linked_snapshot_sha256": "bce2e2f2070e26fa6b2a69f1bd8725d933a59ced42cec6f5d323b35c5b141b9a"
+    },
+    {
+      "path": "docs/PUBLICATION.md",
+      "sha256": "5e08ff48e55c8a46c279e8b88754711b52589552f4d3f239e82230174129edca",
+      "bytes": 1229,
+      "origin": "supplement linkage in linked-v1 revision",
+      "parent_sha256": "8399c327bd480751a016638eaa41edbbc0790c3c8f4dace5f1a61a61b3ceca00",
+      "linked_snapshot_sha256": "3b9283b64a79cf511a73a6e5a6cfd5a5dea15ff3d8820d87e0216bb7b6dfd561"
+    },
+    {
+      "path": "docs/REPRODUCTION.md",
+      "sha256": "3dbbb68cc7ad094bd309b7d1eb4a079fe30f1d0a9698deabbf998a189dc9b500",
+      "bytes": 16856,
+      "source_member": "docs/REPRODUCTION.md",
+      "source_sha256": "ac699003c14b000cd452a8dadcb259fff1a1efb26ad13f31c449f74ccccf02f6",
+      "change": "repository presentation or path adaptation",
+      "parent_sha256": "cf988ca8a5c521a58f48b6a31acdd73fd3896dafbf98a42f295ebae9eb272e9e",
+      "origin": "supplement linkage in linked-v1 revision",
+      "linked_snapshot_sha256": "03cce7bc8a8dc10779498ac757dd90b1337efc5d016023c5e814e79451e786c4"
+    },
+    {
+      "path": "experiments/gaussian/PROTOCOL_SYNTHETIC.md",
+      "sha256": "c60b125f889b4918516bd0f71dee1a316ac56304e7a8bc6e401091eb2aab5d87",
+      "bytes": 2280,
+      "source_member": "synthetic/PROTOCOL_SYNTHETIC.md",
+      "source_sha256": "c60b125f889b4918516bd0f71dee1a316ac56304e7a8bc6e401091eb2aab5d87",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/gaussian/example.py",
+      "sha256": "0486d8a6eb5af65cbb97126eaaa43dfe18fb8fe51077c2d39e0be8e91346aab1",
+      "bytes": 509,
+      "source_member": "synthetic/example.py",
+      "source_sha256": "0486d8a6eb5af65cbb97126eaaa43dfe18fb8fe51077c2d39e0be8e91346aab1",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/gaussian/expected_summary.json",
+      "sha256": "225c77fe50664023f3088cc59950b38278cb71e6cb77cfa3d6f9c92fd9b35762",
+      "bytes": 3265,
+      "source_member": "synthetic/expected_summary.json",
+      "source_sha256": "225c77fe50664023f3088cc59950b38278cb71e6cb77cfa3d6f9c92fd9b35762",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/gaussian/synthetic.py",
+      "sha256": "20c6e289eb97f69ed9cafc99eaaee47cff95baf3a026457d00c3ec7072c2d718",
+      "bytes": 5258,
+      "source_member": "synthetic/synthetic.py",
+      "source_sha256": "20c6e289eb97f69ed9cafc99eaaee47cff95baf3a026457d00c3ec7072c2d718",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/gaussian/verify_synthetic.py",
+      "sha256": "130c7328994f94e318f9008e396ab4d77f2ab8483d547bff96a2c1ab7c1841d9",
+      "bytes": 3252,
+      "source_member": "synthetic/verify_synthetic.py",
+      "source_sha256": "130c7328994f94e318f9008e396ab4d77f2ab8483d547bff96a2c1ab7c1841d9",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/experiments/phase-a/evaluate_joint_fidelity.py",
+      "sha256": "d4dd0b20ca62ee36ed017c16858c61e8de6608a469be80ef15035f2946c3b514",
+      "bytes": 18520,
+      "source_member": "retrospective/experiments/phase-a/evaluate_joint_fidelity.py",
+      "source_sha256": "d4dd0b20ca62ee36ed017c16858c61e8de6608a469be80ef15035f2946c3b514",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/PROTOCOL_CPU.md",
+      "sha256": "2b54d7c8ae8fee88a8fb800bdf76648ff51582eb15b4f293dcef0c5a6251608e",
+      "bytes": 890,
+      "source_member": "retrospective/referee-response/PROTOCOL_CPU.md",
+      "source_sha256": "2b54d7c8ae8fee88a8fb800bdf76648ff51582eb15b4f293dcef0c5a6251608e",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/PROTOCOL_POINT.md",
+      "sha256": "fedfd0c6cafc0bf42d8ef68ac21397b34be0bc51fdcddd0c4605b74600ca3cd7",
+      "bytes": 3097,
+      "source_member": "retrospective/referee-response/PROTOCOL_POINT.md",
+      "source_sha256": "fedfd0c6cafc0bf42d8ef68ac21397b34be0bc51fdcddd0c4605b74600ca3cd7",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/PROTOCOL_PROBABILITY.md",
+      "sha256": "ae21b31e77d57a57296c996ba13e38d9a353f2a46addbc75edc315f66826ef98",
+      "bytes": 2625,
+      "source_member": "retrospective/referee-response/PROTOCOL_PROBABILITY.md",
+      "source_sha256": "ae21b31e77d57a57296c996ba13e38d9a353f2a46addbc75edc315f66826ef98",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/PROTOCOL_ROBUSTNESS.md",
+      "sha256": "5f194575be2c004b73327cc5f65c062701b33095867a3691cce8fbd6eff18586",
+      "bytes": 2178,
+      "source_member": "retrospective/referee-response/PROTOCOL_ROBUSTNESS.md",
+      "source_sha256": "5f194575be2c004b73327cc5f65c062701b33095867a3691cce8fbd6eff18586",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/cpu.py",
+      "sha256": "ad93bec8286ea73c82392209b8f6fa4c7d7c2b611473f6b9ecea4391962f8f83",
+      "bytes": 1929,
+      "source_member": "retrospective/referee-response/cpu.py",
+      "source_sha256": "ad93bec8286ea73c82392209b8f6fa4c7d7c2b611473f6b9ecea4391962f8f83",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/point.py",
+      "sha256": "fb807a34e1f17fea3d42699c0acf946632342d1a7dae67e210bb68c1c791ed8b",
+      "bytes": 8213,
+      "source_member": "retrospective/referee-response/point.py",
+      "source_sha256": "fb807a34e1f17fea3d42699c0acf946632342d1a7dae67e210bb68c1c791ed8b",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/probability.py",
+      "sha256": "f3fabb2ee7737f0bcf953775dc260fc84cad43b71171218e29eb5081ca451892",
+      "bytes": 8221,
+      "source_member": "retrospective/referee-response/probability.py",
+      "source_sha256": "f3fabb2ee7737f0bcf953775dc260fc84cad43b71171218e29eb5081ca451892",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/referee-response/robustness.py",
+      "sha256": "2966dbcdcee822ecc0ac05a03b408ad004ac405f14b30cb14bbacbc92324ff37",
+      "bytes": 4610,
+      "source_member": "retrospective/referee-response/robustness.py",
+      "source_sha256": "2966dbcdcee822ecc0ac05a03b408ad004ac405f14b30cb14bbacbc92324ff37",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/release/windvision-reviewed-internal-v6/docs/research/CONFIRMATION.md",
+      "sha256": "c318380ff98b8e4d2fac8335cd55fb068696b15316af406258fff7bc7f7ccd68",
+      "bytes": 3000,
+      "source_member": "retrospective/release/windvision-reviewed-internal-v6/docs/research/CONFIRMATION.md",
+      "source_sha256": "c318380ff98b8e4d2fac8335cd55fb068696b15316af406258fff7bc7f7ccd68",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/release/windvision-reviewed-internal-v6/docs/research/NOISE_AWARE_PROTOCOL_V1.json",
+      "sha256": "ea009f0480d00a36a82fdae996cc820b623ff15942d46ecac6ab96b8d5995a27",
+      "bytes": 2453,
+      "source_member": "retrospective/release/windvision-reviewed-internal-v6/docs/research/NOISE_AWARE_PROTOCOL_V1.json",
+      "source_sha256": "ea009f0480d00a36a82fdae996cc820b623ff15942d46ecac6ab96b8d5995a27",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/release/windvision-reviewed-internal-v6/experiments/phase-a/cell19-covariance-verified-001.json",
+      "sha256": "69c7f0cc5098fb823bb5be23aaa9b2d2f983f26268c760c566deb0953d06ba77",
+      "bytes": 1181,
+      "source_member": "retrospective/release/windvision-reviewed-internal-v6/experiments/phase-a/cell19-covariance-verified-001.json",
+      "source_sha256": "69c7f0cc5098fb823bb5be23aaa9b2d2f983f26268c760c566deb0953d06ba77",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/release/windvision-reviewed-internal-v6/experiments/phase-a/cell19-to-cell23-lineage-001.json",
+      "sha256": "bb7229c5e1a972e3aab9337db3c40f523a1af8d97d08789ca82aa5a8d628d39c",
+      "bytes": 520,
+      "source_member": "retrospective/release/windvision-reviewed-internal-v6/experiments/phase-a/cell19-to-cell23-lineage-001.json",
+      "source_sha256": "bb7229c5e1a972e3aab9337db3c40f523a1af8d97d08789ca82aa5a8d628d39c",
+      "change": "unchanged"
+    },
+    {
+      "path": "experiments/historical/release/windvision-reviewed-internal-v6/release_manifest.json",
+      "sha256": "86bd2fbac2f48a3cd724fc81ba8a4163bd809f8aaca6b501867a1cb3b4d4ce05",
+      "bytes": 30916,
+      "source_member": "retrospective/release/windvision-reviewed-internal-v6/release_manifest.json",
+      "source_sha256": "86bd2fbac2f48a3cd724fc81ba8a4163bd809f8aaca6b501867a1cb3b4d4ce05",
+      "change": "unchanged"
+    },
+    {
+      "path": "metrics/frozen_summary.json",
+      "sha256": "09c23d61c737b897dcd8dc599243f2e62aa53d662d04d57abe2957bd1ecc2fd8",
+      "bytes": 78179,
+      "source_member": "metrics/frozen_summary.json",
+      "source_sha256": "09c23d61c737b897dcd8dc599243f2e62aa53d662d04d57abe2957bd1ecc2fd8",
+      "change": "unchanged"
+    },
+    {
+      "path": "pyproject.toml",
+      "sha256": "3f2068e2c8dca5f294e70713d7f2b4e9ce4072cb9e27f819e55be515675709fe",
+      "bytes": 922,
+      "source_member": "toolkit/pyproject.toml",
+      "source_sha256": "3f2068e2c8dca5f294e70713d7f2b4e9ce4072cb9e27f819e55be515675709fe",
+      "change": "unchanged"
+    },
+    {
+      "path": "qa/verify.py",
+      "sha256": "e72446369b10339435c3b36105c4fb643a936c6eaa1091f55d3324b7adfb4c71",
+      "bytes": 3791,
+      "origin": "canonical repository preparation"
+    },
+    {
+      "path": "requirements-cpu.txt",
+      "sha256": "7aa976b8c14474e00ad969abd5981505f788da90f31ad5b868a8133980f49ef5",
+      "bytes": 26,
+      "source_member": "toolkit/requirements-cpu.txt",
+      "source_sha256": "7aa976b8c14474e00ad969abd5981505f788da90f31ad5b868a8133980f49ef5",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/ASSIGNMENT_CLOSEOUT.md",
+      "sha256": "4837c9d0761fd38790755c6935c01c1b9243990da5d80810f2d75fe47519f588",
+      "bytes": 2650,
+      "source_member": "review/ASSIGNMENT_CLOSEOUT.md",
+      "source_sha256": "4837c9d0761fd38790755c6935c01c1b9243990da5d80810f2d75fe47519f588",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/CLAIMS.md",
+      "sha256": "5f172a65ca1da9da5649179f1b61be77f00ec6a7b1b289b0c7d6a17965529de7",
+      "bytes": 4666,
+      "source_member": "review/CLAIMS.md",
+      "source_sha256": "9c0935b8d404c6d6ce45e9b13c6ea7473fbcb2dbc5f107a2bac56013fe584bc4",
+      "change": "repository presentation or path adaptation",
+      "linked_snapshot_sha256": "7d98929748d5357ada02e2fe47f0ca3257638b78d425f40904d224c67f841550"
+    },
+    {
+      "path": "review/COMPUTE_REPORT.md",
+      "sha256": "e161e338ef6f8b407c77d09e1bd2a0f6088f7f1147798f09fdfed849021491c9",
+      "bytes": 3407,
+      "source_member": "review/COMPUTE_REPORT.md",
+      "source_sha256": "e161e338ef6f8b407c77d09e1bd2a0f6088f7f1147798f09fdfed849021491c9",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/Executive_Summary.md",
+      "sha256": "bb90653e75a95a43cbd5413de6f7470897818a2a1fda682450166299521496b1",
+      "bytes": 2378,
+      "source_member": "review/Executive_Summary.md",
+      "source_sha256": "bb90653e75a95a43cbd5413de6f7470897818a2a1fda682450166299521496b1",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/Manuscript.pdf",
+      "sha256": "b755c169f914e94bb5c73759b80fd323413bb7903b968ce5e742ab917a495b46",
+      "bytes": 191603,
+      "source_member": "review/Manuscript.pdf",
+      "source_sha256": "9a7338e61029e5b8f3c0ddba26ce61f9d94f413f6359a57eca1ab991a6fde857",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "9a7338e61029e5b8f3c0ddba26ce61f9d94f413f6359a57eca1ab991a6fde857"
+    },
+    {
+      "path": "review/Manuscript.tex",
+      "sha256": "e2a5dbdf70c929932e8aa5289b76bba127e7ec2aafc5326edbd034bc65193643",
+      "bytes": 9443,
+      "source_member": "review/Manuscript.tex",
+      "source_sha256": "6fda659088c1a42ab874ffb797f029dded26a8cf120e427418834c60bc05ce93",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "6fda659088c1a42ab874ffb797f029dded26a8cf120e427418834c60bc05ce93"
+    },
+    {
+      "path": "review/Presentation.md",
+      "sha256": "f464340432dfda5acb30ad0adc83e34a383c239dd187fce63b6eb566833eeb0a",
+      "bytes": 5748,
+      "source_member": "review/Presentation.md",
+      "source_sha256": "f3aac4b797b2906a6860efb0b568b3faa351461c19cc786525d2e8f114a74f70",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "f3aac4b797b2906a6860efb0b568b3faa351461c19cc786525d2e8f114a74f70"
+    },
+    {
+      "path": "review/Presentation.pdf",
+      "sha256": "79f8dea21b760d8714d58962940048220f28488728ae0e8becd15d399d4f18bf",
+      "bytes": 118661,
+      "source_member": "review/Presentation.pdf",
+      "source_sha256": "ef46d63be0e68b6548f8e630ae378b9eb3482f30da3040372ce5a50568ff9d7d",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "ef46d63be0e68b6548f8e630ae378b9eb3482f30da3040372ce5a50568ff9d7d"
+    },
+    {
+      "path": "review/RESPONSE_MATRIX.md",
+      "sha256": "d7e82f63d42719374ed560d202c018c25f73bd5951e9cc376748d53e560eebf2",
+      "bytes": 4983,
+      "source_member": "review/RESPONSE_MATRIX.md",
+      "source_sha256": "d7e82f63d42719374ed560d202c018c25f73bd5951e9cc376748d53e560eebf2",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/Slide_Notes.md",
+      "sha256": "54c1f4d9411ee9bb5208d141253dd391fd5539df44ae7553e68695067c022d12",
+      "bytes": 2395,
+      "source_member": "review/Slide_Notes.md",
+      "source_sha256": "55f6067afb0031317ff28657d89d3f981a1b1a76b2dbd399269ef556011a6c84",
+      "change": "unchanged",
+      "linked_snapshot_sha256": "55f6067afb0031317ff28657d89d3f981a1b1a76b2dbd399269ef556011a6c84"
+    },
+    {
+      "path": "review/Supplement.pdf",
+      "sha256": "41e74e7e608118ed287df618a63d5a41600e80f40687364ffa4f9e457893a5ab",
+      "bytes": 191515,
+      "source_member": "review/Supplement.pdf",
+      "source_sha256": "41e74e7e608118ed287df618a63d5a41600e80f40687364ffa4f9e457893a5ab",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/Supplement.tex",
+      "sha256": "d621d873f76d9a6e73d658c6c039ebc1ff9890c0cfdacf59ede162eb3e3a790a",
+      "bytes": 7183,
+      "source_member": "review/Supplement.tex",
+      "source_sha256": "d621d873f76d9a6e73d658c6c039ebc1ff9890c0cfdacf59ede162eb3e3a790a",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/build_presentation.py",
+      "sha256": "da78528ea562047c0bb3e185b78ec9486dbc95198fea15c6c05ec34fe3c47938",
+      "bytes": 3135,
+      "source_member": "review/build_presentation.py",
+      "source_sha256": "da78528ea562047c0bb3e185b78ec9486dbc95198fea15c6c05ec34fe3c47938",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/figures/batching.pdf",
+      "sha256": "6f3561da135384a369f04f3c61da7d80512467790d8e6280e5457ccf620245bb",
+      "bytes": 22290,
+      "source_member": "review/figures/batching.pdf",
+      "source_sha256": "6f3561da135384a369f04f3c61da7d80512467790d8e6280e5457ccf620245bb",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/figures/comparison.pdf",
+      "sha256": "0e28d31f25ffc579e89f92d2a265e97dd1b243820115fab543541642248b05ff",
+      "bytes": 23831,
+      "source_member": "review/figures/comparison.pdf",
+      "source_sha256": "0e28d31f25ffc579e89f92d2a265e97dd1b243820115fab543541642248b05ff",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/figures/comparison.png",
+      "sha256": "c23245302434f04d6b714cf1d69188c98038071efcbb45b4e9bf41f6b6453ac6",
+      "bytes": 41554,
+      "origin": "canonical repository preparation",
+      "generated_from": "review/figures/comparison.pdf (PyMuPDF, 2.5x)"
+    },
+    {
+      "path": "review/figures/plot_batching.py",
+      "sha256": "9841fea04de268fe93dd2ff128f0554c07c8659b0c44b6d1dbb99564ce80cc52",
+      "bytes": 3558,
+      "origin": "canonical repository preparation",
+      "adapted_from": "publication-candidate/make_figures.py",
+      "source_sha256": "de9c76155360c236a850f0c18de4ad67627c76f3e1238c46f4ca6f141629db70",
+      "linked_snapshot_sha256": "3ffec54257b71771da346639be3b09cb3f7d806735119d091286d3daf59eb3ea"
+    },
+    {
+      "path": "review/figures/plot_comparison.py",
+      "sha256": "de0fcb9a1f3be842445d96a7f60fa8fb4668aee5e051894476a627c8172e9c9f",
+      "bytes": 2207,
+      "origin": "canonical repository preparation",
+      "adapted_from": "referee-response/plot.py",
+      "source_sha256": "96cef0c7bc5d95d4755ec779032f186b6476412e44191e4f452ae1fffebbb75a"
+    },
+    {
+      "path": "review/make_equations.py",
+      "sha256": "69f7c3fb23acf4ce2536cd72c4666dcd95c4bd05bcd556537640d8c314d4f1ca",
+      "bytes": 713,
+      "source_member": "review/make_equations.py",
+      "source_sha256": "69f7c3fb23acf4ce2536cd72c4666dcd95c4bd05bcd556537640d8c314d4f1ca",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/references.tex",
+      "sha256": "7b2f3dbefc00a9669b82180fa8074515bce316c63ff4b4bce450d7e43ef2f74b",
+      "bytes": 1139,
+      "source_member": "review/references.tex",
+      "source_sha256": "7b2f3dbefc00a9669b82180fa8074515bce316c63ff4b4bce450d7e43ef2f74b",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/style.tex",
+      "sha256": "554dba17eb9546099640029d7559a58f3107af88468fe62b871d7ebe823affc0",
+      "bytes": 877,
+      "source_member": "review/style.tex",
+      "source_sha256": "554dba17eb9546099640029d7559a58f3107af88468fe62b871d7ebe823affc0",
+      "change": "unchanged"
+    },
+    {
+      "path": "review/typeset_proof.py",
+      "sha256": "d5d119d6fd7743b11c065f57996455ecd96d9c7d4b5c84fca8797c234b81a506",
+      "bytes": 5599,
+      "source_member": "review/typeset_proof.py",
+      "source_sha256": "d5d119d6fd7743b11c065f57996455ecd96d9c7d4b5c84fca8797c234b81a506",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/__init__.py",
+      "sha256": "7e9db5483e52ff75831b7440f3f6500fa61853421a6d8a85fdbe387debabb1e7",
+      "bytes": 74,
+      "source_member": "toolkit/src/windvision/__init__.py",
+      "source_sha256": "7e9db5483e52ff75831b7440f3f6500fa61853421a6d8a85fdbe387debabb1e7",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/app.css",
+      "sha256": "643b55de6e6c63ec2385ead1a454e8e7ae1bbdd8d200274f7f063cec551703b2",
+      "bytes": 720,
+      "source_member": "toolkit/src/windvision/app.css",
+      "source_sha256": "643b55de6e6c63ec2385ead1a454e8e7ae1bbdd8d200274f7f063cec551703b2",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/app.html",
+      "sha256": "8bb5076755029b406987e4e12dd193f5e202da32752b951730d2688323445d72",
+      "bytes": 2701,
+      "source_member": "toolkit/src/windvision/app.html",
+      "source_sha256": "8bb5076755029b406987e4e12dd193f5e202da32752b951730d2688323445d72",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/app.js",
+      "sha256": "a967f824ef4e88d168618c197ef780f13359116721a97adb63464d1ee411b243",
+      "bytes": 5054,
+      "source_member": "toolkit/src/windvision/app.js",
+      "source_sha256": "a967f824ef4e88d168618c197ef780f13359116721a97adb63464d1ee411b243",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/app.py",
+      "sha256": "359f33000469d4826492e298e68e49c59606020172fe0ed2126c4a5e5d018f6d",
+      "bytes": 6889,
+      "source_member": "toolkit/src/windvision/app.py",
+      "source_sha256": "359f33000469d4826492e298e68e49c59606020172fe0ed2126c4a5e5d018f6d",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/architecture.py",
+      "sha256": "e9aa7891f8bdd47ba4b91ec4066ff6ecc97984ee2ffc51ac81494d9269646a2b",
+      "bytes": 3214,
+      "source_member": "toolkit/src/windvision/architecture.py",
+      "source_sha256": "e9aa7891f8bdd47ba4b91ec4066ff6ecc97984ee2ffc51ac81494d9269646a2b",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/baselines.py",
+      "sha256": "69b393e960c037f7450a92049dfd2dfb8f726a2f54b8d426475ec70298aed163",
+      "bytes": 2123,
+      "source_member": "toolkit/src/windvision/baselines.py",
+      "source_sha256": "69b393e960c037f7450a92049dfd2dfb8f726a2f54b8d426475ec70298aed163",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/benchmark.py",
+      "sha256": "5b8145cab160e6c1b7763af73b4730d618a5cea80b2191cfe22fa5ec34639e64",
+      "bytes": 9592,
+      "source_member": "toolkit/src/windvision/benchmark.py",
+      "source_sha256": "5b8145cab160e6c1b7763af73b4730d618a5cea80b2191cfe22fa5ec34639e64",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/calibration.py",
+      "sha256": "81a79a4b335b9ab14466591f6da4f3828988c57f3a2a3f8a40a9c7e9b976ba6d",
+      "bytes": 2808,
+      "source_member": "toolkit/src/windvision/calibration.py",
+      "source_sha256": "81a79a4b335b9ab14466591f6da4f3828988c57f3a2a3f8a40a9c7e9b976ba6d",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/cli.py",
+      "sha256": "ca37e9d5c002731b66b1ff9ce555ef19c9d77f7e00bc38129187ffdae193484b",
+      "bytes": 1054,
+      "source_member": "toolkit/src/windvision/cli.py",
+      "source_sha256": "ca37e9d5c002731b66b1ff9ce555ef19c9d77f7e00bc38129187ffdae193484b",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/confirmation.py",
+      "sha256": "6b0d09c6e13775e4282d11bc7a4973c6bcf2ca39b484243ee4235a1b2bc1ee1c",
+      "bytes": 6656,
+      "source_member": "toolkit/src/windvision/confirmation.py",
+      "source_sha256": "6b0d09c6e13775e4282d11bc7a4973c6bcf2ca39b484243ee4235a1b2bc1ee1c",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/difficulty.py",
+      "sha256": "fb467fd48a235709ee78843af791344f6356cde113ced234a3f56ef2086f8f9c",
+      "bytes": 5710,
+      "source_member": "toolkit/src/windvision/difficulty.py",
+      "source_sha256": "fb467fd48a235709ee78843af791344f6356cde113ced234a3f56ef2086f8f9c",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/inputs.json",
+      "sha256": "746fa9110c21b88c900ec4e79a4aa440cb3d27457ddfdfb5a6ce9c7e7fbcf828",
+      "bytes": 21620,
+      "source_member": "toolkit/src/windvision/inputs.json",
+      "source_sha256": "746fa9110c21b88c900ec4e79a4aa440cb3d27457ddfdfb5a6ce9c7e7fbcf828",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/metrics.py",
+      "sha256": "bb22cbf90a42e7e6124dc45716e0714aeb7df2b2d1ab3ebddbd4ba13de5349e9",
+      "bytes": 5059,
+      "source_member": "toolkit/src/windvision/metrics.py",
+      "source_sha256": "bb22cbf90a42e7e6124dc45716e0714aeb7df2b2d1ab3ebddbd4ba13de5349e9",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/noise.py",
+      "sha256": "07ae668efe338a2d816a286d7f240863d83538954a251619dee94a5c465554ed",
+      "bytes": 2797,
+      "source_member": "toolkit/src/windvision/noise.py",
+      "source_sha256": "07ae668efe338a2d816a286d7f240863d83538954a251619dee94a5c465554ed",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/performance.py",
+      "sha256": "1f3837225631359f1ad2b9cf8f1bf4959c44b532b119aec6194584616a58b989",
+      "bytes": 7535,
+      "source_member": "toolkit/src/windvision/performance.py",
+      "source_sha256": "1f3837225631359f1ad2b9cf8f1bf4959c44b532b119aec6194584616a58b989",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/portable.py",
+      "sha256": "47f17e35c2140f1109e69c6cb450d123576cafcac316f5c155951af32ab51a5c",
+      "bytes": 8365,
+      "source_member": "toolkit/src/windvision/portable.py",
+      "source_sha256": "47f17e35c2140f1109e69c6cb450d123576cafcac316f5c155951af32ab51a5c",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/portable_cli.py",
+      "sha256": "249d6ea8a7514fda5c96462625a4871839ca7a45af848e64fb517efcc5e749c0",
+      "bytes": 2255,
+      "source_member": "toolkit/src/windvision/portable_cli.py",
+      "source_sha256": "249d6ea8a7514fda5c96462625a4871839ca7a45af848e64fb517efcc5e749c0",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/provenance.py",
+      "sha256": "215d96ba2bd18f42f6385ea875f8f1e172fb952327d3c7f4d9e79d23e0cde4b5",
+      "bytes": 1994,
+      "source_member": "toolkit/src/windvision/provenance.py",
+      "source_sha256": "215d96ba2bd18f42f6385ea875f8f1e172fb952327d3c7f4d9e79d23e0cde4b5",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/replay.py",
+      "sha256": "c42d893e957f67bc06f0db50e95850fd428941806ffb976c18ce2c879c53baa1",
+      "bytes": 8704,
+      "source_member": "toolkit/src/windvision/replay.py",
+      "source_sha256": "c42d893e957f67bc06f0db50e95850fd428941806ffb976c18ce2c879c53baa1",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/spectral.py",
+      "sha256": "93a0bcd669599dfd5b6821d31e4fc9b6c09971661fc857dcb010fc53d4178f1a",
+      "bytes": 4319,
+      "source_member": "toolkit/src/windvision/spectral.py",
+      "source_sha256": "93a0bcd669599dfd5b6821d31e4fc9b6c09971661fc857dcb010fc53d4178f1a",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/splits.py",
+      "sha256": "a806d2cfe8a57cd4ea3fdbba5bf948e160d0b4661e1ad353d74d615df7cd93b7",
+      "bytes": 1436,
+      "source_member": "toolkit/src/windvision/splits.py",
+      "source_sha256": "a806d2cfe8a57cd4ea3fdbba5bf948e160d0b4661e1ad353d74d615df7cd93b7",
+      "change": "unchanged"
+    },
+    {
+      "path": "src/windvision/stochastic.py",
+      "sha256": "d7d8898bcb2caef9f2a858b9a6c4596b82ad7359675fc26fe46f66e3828be113",
+      "bytes": 7011,
+      "source_member": "toolkit/src/windvision/stochastic.py",
+      "source_sha256": "d7d8898bcb2caef9f2a858b9a6c4596b82ad7359675fc26fe46f66e3828be113",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_app_performance.py",
+      "sha256": "cc966b9addc5c18dc538759080ce0065683bb5bd06e73b0dc49f18468e1c4aeb",
+      "bytes": 6660,
+      "source_member": "toolkit/tests/test_app_performance.py",
+      "source_sha256": "6dea375bf2d09316a72ecef7bb35c60f515cfe6db4239b42caeb427cb139f3f7",
+      "change": "repository presentation or path adaptation"
+    },
+    {
+      "path": "tests/test_architecture.py",
+      "sha256": "21ede7a85d49f70ae7cde25a376e273d2174900327570b698c4cad089d736a7a",
+      "bytes": 1809,
+      "source_member": "toolkit/tests/test_architecture.py",
+      "source_sha256": "21ede7a85d49f70ae7cde25a376e273d2174900327570b698c4cad089d736a7a",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_baselines.py",
+      "sha256": "646879a0af809afbf205d8dc9990ad2c0ad2698cc60eccf738a215104dfb3321",
+      "bytes": 1409,
+      "source_member": "toolkit/tests/test_baselines.py",
+      "source_sha256": "646879a0af809afbf205d8dc9990ad2c0ad2698cc60eccf738a215104dfb3321",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_calibration.py",
+      "sha256": "e99385c3f4e173c05fd468dda95b6278b4c40cddbe101439579415d1c8401d78",
+      "bytes": 2160,
+      "source_member": "toolkit/tests/test_calibration.py",
+      "source_sha256": "e99385c3f4e173c05fd468dda95b6278b4c40cddbe101439579415d1c8401d78",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_difficulty.py",
+      "sha256": "4938db7e002cf6637a34ebb22145be8315ff00d3b096b28fbb8d3a002417254f",
+      "bytes": 6710,
+      "source_member": "toolkit/tests/test_difficulty.py",
+      "source_sha256": "4938db7e002cf6637a34ebb22145be8315ff00d3b096b28fbb8d3a002417254f",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_mixed_precision.py",
+      "sha256": "e2a321c7a1d83942b499dcf61d612b7c248726d16546450acef0d50ed296d2a7",
+      "bytes": 1235,
+      "source_member": "toolkit/tests/test_mixed_precision.py",
+      "source_sha256": "3a358288363c052ba0a018abc36e165f56b32dcf8decdea0f4b1201ef4d94d3d",
+      "change": "repository presentation or path adaptation"
+    },
+    {
+      "path": "tests/test_noise.py",
+      "sha256": "2e1de854f9cf3b520103594d472d74983133807f4aeadb972ad1fbaf980e9a07",
+      "bytes": 1761,
+      "source_member": "toolkit/tests/test_noise.py",
+      "source_sha256": "2e1de854f9cf3b520103594d472d74983133807f4aeadb972ad1fbaf980e9a07",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_phase_a.py",
+      "sha256": "83e8b70c54f06cf1bec597bc547e5dda793111709e142002da1921667a74ee49",
+      "bytes": 4649,
+      "source_member": "toolkit/tests/test_phase_a.py",
+      "source_sha256": "83e8b70c54f06cf1bec597bc547e5dda793111709e142002da1921667a74ee49",
+      "change": "unchanged"
+    },
+    {
+      "path": "tests/test_release_v2.py",
+      "sha256": "c374be1a0d4ab38da1975a858df8f685dff50154306362cf9fd943588a0d6bfc",
+      "bytes": 4251,
+      "source_member": "toolkit/tests/test_release_v2.py",
+      "source_sha256": "2356accb31ed29ca111fe16d7061c73889c1519aad54d8c2d83b3373dc7be666",
+      "change": "repository presentation or path adaptation"
+    },
+    {
+      "path": "tests/test_stochastic.py",
+      "sha256": "2c389b2023f21557a989a2d67f50e5bd93809d3d8831a46e13d6b9c85fd6c204",
+      "bytes": 3151,
+      "source_member": "toolkit/tests/test_stochastic.py",
+      "source_sha256": "94d0b428475e45454d4b375d9d6da0e672655ee41bd20770eb77c6ba995110bd",
+      "change": "repository presentation or path adaptation"
+    },
+    {
+      "path": "tools/run_noise_aware.py",
+      "sha256": "e02d1b213765c19be6e690355a298ecc662f3cbe4b9773e84aa2e0dbf9056dec",
+      "bytes": 6318,
+      "source_member": "toolkit/tools/run_noise_aware.py",
+      "source_sha256": "e02d1b213765c19be6e690355a298ecc662f3cbe4b9773e84aa2e0dbf9056dec",
+      "change": "unchanged"
+    },
+    {
+      "path": "tools/standalone_science.py",
+      "sha256": "0ce72e4236dcc86f48aea258289a5b53f5f969175eb3972f7fe16254d95fe3cf",
+      "bytes": 9065,
+      "source_member": "toolkit/tools/standalone_science.py",
+      "source_sha256": "0ce72e4236dcc86f48aea258289a5b53f5f969175eb3972f7fe16254d95fe3cf",
+      "change": "unchanged"
+    }
+  ],
+  "supplements": {
+    "wind-vision-compute-records-v1.zip": {
+      "bytes": 92927,
+      "sha256": "c4517b1273908cb1556a0788b9cf736678542af85597b82994715eca5c64be8b",
+      "members": 13,
+      "unpacked_bytes": 607084,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-compute-records-v1.zip"
+    },
+    "wind-vision-historical-inputs-v1.zip": {
+      "bytes": 32536725,
+      "sha256": "9d1d18bb5628e1479ce64020ffe61d97e8565310e224e973e42347355ff8018f",
+      "members": 21,
+      "unpacked_bytes": 33843989,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-historical-inputs-v1.zip"
+    },
+    "wind-vision-independent-evidence-v1.zip": {
+      "bytes": 13336,
+      "sha256": "c652ab75f730770da945f41835b6043dfd3fb3aa7a631ff8e256816549bc5bda",
+      "members": 3,
+      "unpacked_bytes": 67145,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-independent-evidence-v1.zip"
+    },
+    "wind-vision-notebook-sources-v1.zip": {
+      "bytes": 744092,
+      "sha256": "41fc77cdfdb8c70a4adb4551ef3b222baf9db45093e00068fa9afce63ec57dce",
+      "members": 7,
+      "unpacked_bytes": 3793743,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-notebook-sources-v1.zip"
+    },
+    "wind-vision-phase-a-evidence-v1.zip": {
+      "bytes": 18948424,
+      "sha256": "7ec2fe4f4296c741448c4c1b5cc6b1338b7315ecb526af2dd78f8f903e3737b5",
+      "members": 25,
+      "unpacked_bytes": 19013423,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-phase-a-evidence-v1.zip"
+    },
+    "wind-vision-portable-v1.zip": {
+      "bytes": 18250142,
+      "sha256": "b75dfdd63ba282c7093515b613c77eb676eafe3df43a4779960f4fb4ee1cdbb9",
+      "members": 5,
+      "unpacked_bytes": 18246024,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-portable-v1.zip"
+    },
+    "wind-vision-wind-records-v1.zip": {
+      "bytes": 76417948,
+      "sha256": "68ba5a4105f3f56617ab92b0ea3e858525efdbcd1a92d02e49b83073f3a5f5bd",
+      "members": 8,
+      "unpacked_bytes": 76914766,
+      "url": "https://github.com/Prakhar2828/wind-vision-research/releases/download/wind-vision-research-2026-12-11/wind-vision-wind-records-v1.zip"
+    }
+  },
+  "documentation_revision": "public-1",
+  "parent_archive_sha256": "523b08aba1a2c1d848483ccfc214c4d48908838ef786c37c6d19c54b1e55f1e0",
+  "compute_publication_derivatives": {
+    "experiments/performance/colab-l4-pilot-001.json": {
+      "source_sha256": "bc34e6b2130d8249ad3c937b8d7c66ede63e1f32f953172d02fa1774eb598ccd",
+      "public_sha256": "28e68d24222e5eac49a85d29c2a6f4c7372b08fbd8cdeda46fece613379038b3"
+    },
+    "experiments/performance/colab-t4-components-001.json": {
+      "source_sha256": "4a214b9f81f267a21e83dc28e7fa1d703791d7539ca815572ee6c206f319688d",
+      "public_sha256": "efc69fc7e9c5051b8306264b68efca0fc98642a0e2e82ee2ed8f19c497f628c4"
+    },
+    "experiments/performance/colab-t4-pilot-001.json": {
+      "source_sha256": "f3917114dac4551124086d9e6b8c1cc4e2a4d3e1589dc749c1178dd526b86ea1",
+      "public_sha256": "78951a0d3c2e4f9b00bb5c4e0be92d36bf748842cfe3181087251db1a7b178c9"
+    },
+    "experiments/performance/stochastic-colab-t4-001.json": {
+      "source_sha256": "e82595fbd8cfc6487bc50a8f8ec5963799d0575b389a0800499421d16115e6c9",
+      "public_sha256": "99da166305baf7dfec988413b14a206ca44663b77a51162f4e2278fefb171dca"
+    }
+  },
+  "release_tag": "wind-vision-research-2026-12-11"
+}

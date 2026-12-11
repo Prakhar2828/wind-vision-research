@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "status": "registered before scoring",
+  "hypothesis": "Known observation noise in the spectral normal equations reduces noisy-input error relative to the frozen clean spectral predictor and closes some or all of the gap to spatial ridge.",
+  "units_and_formulation": "Center each sensor by its training mean for each bin after orthonormal rFFT of velocity divided by 49. For white noise SD s in m/s, covariance is (s/49)^2 I in every bin, including DC and Nyquist. Estimate complex Hermitian observed covariance and withheld-observed cross-covariance on training fields with divisor n-1. Solve W=C_mo[C_oo+(0.02*tr(C_oo)/40+1e-8+(s/49)^2)I]^-1.",
+  "inputs": "Digest-verified wind512 only. Canonical parent IDs and frozen 448/64 allocation. Frozen portable transfer and model coordinates. Train-only profile from the portable bundle is allowed by the historical fitting provenance.",
+  "comparators": ["frozen portable spectral", "train-only spatial ridge (fixed 0.02 of mean variance)", "four-neighbor observed-profile IDW", "train-fit noise-aware spectral"],
+  "design": "On clean targets and identical noisy tracks across predictors, eval noise SDs 0,0.1,0.5,1 m/s with shared standard normals per seed, seeds 7302,7304,7305. Use each known injected SD exactly, without estimating from outcomes. Process all cases, no adaptive sweep.",
+  "metrics": "Pooled RMSE and MAE, sensor and field errors, matched 95% intervals by 5000 field bootstrap resamples (seed 7331). Average MSE over the fixed seeds within field before resampling. Record seed-specific metrics. Zero-noise refit compared with frozen separately to distinguish covariance-refit effects. Record train condition numbers, Frobenius gain by bin, theoretical and empirical noise-induced RMS.",
+  "acceptance": "Positive improvement against frozen at 0.5 and 1 m/s if both 95% intervals (frozen minus noise-aware) exclude zero on the positive side. Compare against spatial ridge separately, no guarantee of superiority. Clean parity diagnostic only. Numerical requirements: finite coefficients, Hermitian covariance, training identity verified, exact zero change in noise-free expected variance propagation.",
+  "uncertainty": "Point prediction only. No noisy posterior or calibrated noisy intervals are reported.",
+  "stopping_rule": "One fixed run on the Mac; stop after all 4 x 3 cases or preserve an explicit execution failure. No retuning or evaluation expansion."
+}

@@ -1,0 +1,20 @@
+name: CPU verification
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B qa/verify.py
+      - run: python -m pip install -r requirements-cpu.txt
+      - run: python -m pip install --no-deps artifacts/wheels/*.whl
+      - run: python -m pip check
+      - run: python -B -m unittest discover -v -s tests
+      - run: python -B experiments/gaussian/example.py
+      - run: python -B experiments/gaussian/verify_synthetic.py

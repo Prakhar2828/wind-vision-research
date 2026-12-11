@@ -1,0 +1,32 @@
+{
+  "equal-noise-wind": {
+    "frozen_protocol": "experiments/historical/referee-response/PROTOCOL_POINT.md",
+    "protocol_sha256": "fedfd0c6cafc0bf42d8ef68ac21397b34be0bc51fdcddd0c4605b74600ca3cd7",
+    "driver": "experiments/historical/referee-response/point.py"
+  },
+  "wind-noise-sensitivity": {
+    "frozen_protocol": "experiments/historical/referee-response/PROTOCOL_ROBUSTNESS.md",
+    "protocol_sha256": "5f194575be2c004b73327cc5f65c062701b33095867a3691cce8fbd6eff18586",
+    "driver": "experiments/historical/referee-response/robustness.py"
+  },
+  "wind-marginal-calibration": {
+    "frozen_protocol": "experiments/historical/referee-response/PROTOCOL_PROBABILITY.md",
+    "protocol_sha256": "ae21b31e77d57a57296c996ba13e38d9a353f2a46addbc75edc315f66826ef98",
+    "driver": "experiments/historical/referee-response/probability.py"
+  },
+  "cpu-stochastic-generation": {
+    "frozen_protocol": "experiments/historical/referee-response/PROTOCOL_CPU.md",
+    "protocol_sha256": "2b54d7c8ae8fee88a8fb800bdf76648ff51582eb15b4f293dcef0c5a6251608e",
+    "driver": "experiments/historical/referee-response/cpu.py"
+  },
+  "gaussian-covariance-pooling": {
+    "frozen_protocol": "experiments/gaussian/PROTOCOL_SYNTHETIC.md",
+    "protocol_sha256": "c60b125f889b4918516bd0f71dee1a316ac56304e7a8bc6e401091eb2aab5d87",
+    "driver": "experiments/gaussian/synthetic.py"
+  },
+  "historical-noise-transmission": {
+    "frozen_configuration": "experiments/historical/release/windvision-reviewed-internal-v6/docs/research/NOISE_AWARE_PROTOCOL_V1.json",
+    "configuration_sha256": "ea009f0480d00a36a82fdae996cc820b623ff15942d46ecac6ab96b8d5995a27",
+    "driver": "tools/run_noise_aware.py"
+  }
+}

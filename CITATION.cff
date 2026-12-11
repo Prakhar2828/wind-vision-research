@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+type: software
+message: "Please cite this Wind VISION software release when using the implementation."
+title: "Wind VISION: Sparse wind reconstruction under observation noise"
+authors:
+  - family-names: Pandey
+    given-names: Prakhar
+version: "0.4.2"
+abstract: "Software for observation-conditioned reconstruction of simulated wind fields, with an independently runnable Gaussian comparison. The version identifies the scientific library."
+repository-code: "https://github.com/Prakhar2828/wind-vision-research"
+url: "https://github.com/Prakhar2828/wind-vision-research/releases/tag/wind-vision-research-2026-12-11"
+date-released: 2026-12-11
+license: BSD-3-Clause
+keywords:
+  - wind reconstruction
+  - uncertainty quantification
+  - spectral conditioning

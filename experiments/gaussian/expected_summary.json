@@ -1,0 +1,101 @@
+{
+  "protocol_sha256": "c60b125f889b4918516bd0f71dee1a316ac56304e7a8bc6e401091eb2aab5d87",
+  "code_sha256": "20c6e289eb97f69ed9cafc99eaaee47cff95baf3a026457d00c3ec7072c2d718",
+  "development_oracle_coverage90": 0.904296875,
+  "development_scales": {
+    "learned_spectral": 1.0109482993955288,
+    "learned_separable_kriging": 0.9874469809339184
+  },
+  "results": {
+    "matched": {
+      "oracle": {
+        "rmse_mps": 0.387184047714717,
+        "coverage90": 0.9008138020833333,
+        "width90_mps": 1.2752455906490434,
+        "crps_mps": 0.2183494472756955,
+        "wis_mps": 0.14686603665027942
+      },
+      "learned_spectral": {
+        "raw": {
+          "rmse_mps": 0.3919885243118363,
+          "coverage90": 0.89306640625,
+          "width90_mps": 1.262921884370178,
+          "crps_mps": 0.22110013608666973,
+          "wis_mps": 0.14873510437095872
+        },
+        "development_calibrated": {
+          "rmse_mps": 0.3919885243118363,
+          "coverage90": 0.896875,
+          "width90_mps": 1.276748731273428,
+          "crps_mps": 0.2210811642240414,
+          "wis_mps": 0.1487081106239754
+        }
+      },
+      "learned_separable_kriging": {
+        "raw": {
+          "rmse_mps": 0.3882464704897177,
+          "coverage90": 0.9004014756944444,
+          "width90_mps": 1.2769720300100418,
+          "crps_mps": 0.21894582070096438,
+          "wis_mps": 0.1472908018900053
+        },
+        "development_calibrated": {
+          "rmse_mps": 0.3882464704897177,
+          "coverage90": 0.8958984375,
+          "width90_mps": 1.2609421757704726,
+          "crps_mps": 0.21895479321546998,
+          "wis_mps": 0.14730559320927206
+        }
+      },
+      "paired_kriging_minus_spectral_ci95_mps": [
+        -0.004600337624306833,
+        -0.002905454234154711
+      ]
+    },
+    "mismatch": {
+      "oracle": {
+        "rmse_mps": 0.4164924804288372,
+        "coverage90": 0.8979600694444444,
+        "width90_mps": 1.362226391569887,
+        "crps_mps": 0.2351189926855723,
+        "wis_mps": 0.15804539225073078
+      },
+      "learned_spectral": {
+        "raw": {
+          "rmse_mps": 0.42557158325481687,
+          "coverage90": 0.86240234375,
+          "width90_mps": 1.262921884370178,
+          "crps_mps": 0.24083903812512036,
+          "wis_mps": 0.16242187772071068
+        },
+        "development_calibrated": {
+          "rmse_mps": 0.42557158325481687,
+          "coverage90": 0.8665256076388889,
+          "width90_mps": 1.276748731273428,
+          "crps_mps": 0.2407176382383349,
+          "wis_mps": 0.1622384257878776
+        }
+      },
+      "learned_separable_kriging": {
+        "raw": {
+          "rmse_mps": 0.4213039664535576,
+          "coverage90": 0.8708658854166667,
+          "width90_mps": 1.2769720300100418,
+          "crps_mps": 0.2382186211657347,
+          "wis_mps": 0.16046956544516847
+        },
+        "development_calibrated": {
+          "rmse_mps": 0.4213039664535576,
+          "coverage90": 0.8659288194444444,
+          "width90_mps": 1.2609421757704726,
+          "crps_mps": 0.2383460656789841,
+          "wis_mps": 0.16066216983551052
+        }
+      },
+      "paired_kriging_minus_spectral_ci95_mps": [
+        -0.005035182073939359,
+        -0.003463003931984213
+      ]
+    }
+  }
+}

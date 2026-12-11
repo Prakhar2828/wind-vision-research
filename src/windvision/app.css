@@ -1,0 +1,10 @@
+:root{color-scheme:light;font-family:system-ui,sans-serif;color:#162638;background:#eef3f7}
+body{margin:0}main{margin:auto;padding:1rem;max-width:1180px}
+header{padding:1.5rem 0}h1{font-size:clamp(2rem,5vw,3rem);margin:0}
+section{padding:1rem;margin-bottom:.8rem;border:1px solid #d6e1eb;background:#fff}
+h2{font-size:1.18rem;margin:.1rem 0}p{line-height:1.45}
+form,label{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+label{display:inline-flex;margin-right:.5rem}
+button,select,input{font:inherit}button{padding:.35rem .6rem;cursor:pointer}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:.8rem}
+canvas{max-width:100%;height:auto}#provenance{overflow-wrap:anywhere}

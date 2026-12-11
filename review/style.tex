@@ -1,0 +1,14 @@
+\documentclass[10pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,graphicx,fontspec,hyperref}
+% fontspec uses the TeX distribution default font.
+\renewcommand{\thesection}{\Roman{section}.}
+\newcommand{\Paper}[1]{\begin{center}\fontsize{18}{21}\selectfont\bfseries #1\end{center}}
+\newcommand{\By}[1]{\begin{center}\itshape #1\end{center}}
+\newcommand{\Lead}[1]{\begin{quotation}\bfseries #1\end{quotation}}
+\newcommand{\Para}[1]{#1\par}
+\newcommand{\Eq}[1]{\begin{equation}#1\end{equation}}
+\newcommand{\Art}[2]{\begin{center}\includegraphics[width=\linewidth]{figures/#1.pdf}\par\smallskip\small\textbf{Fig. \refstepcounter{figure}\thefigure.} #2\end{center}}
+\newcommand{\WVReference}[2]{\noindent\href{#2}{#1}\par\smallskip}
+\newcommand{\Code}[1]{\noindent\texttt{\detokenize{#1}}\par}
+\newcommand{\Small}[1]{\noindent{\small #1}\par}

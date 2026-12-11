@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width">
+<title>Wind VISION Local Inference</title><link rel="stylesheet" href="/app.css"><script defer src="/app.js"></script></head>
+<body><main>
+<header><h1>Wind VISION</h1><p>Local spectral reconstruction and uncertainty</p></header>
+<section aria-label="Observation input"><form id="form">
+<label>Observed tracks <input id="file" type="file" accept=".npz,.json"></label>
+<button type="button" id="example">Use bundled example</button>
+<label>Seed <input id="seed" type="number" min="0" max="4294967295" value="490701" required></label>
+<label>Antithetic pairs <input id="pairs" type="number" value="4" min="0" max="8" required></label>
+<button>Reconstruct</button><button type="button" id="download" disabled>Download NPZ</button>
+</form><p id="status" role="status">Choose an NPZ or JSON with 40 observed histories on the model grid.</p></section>
+<div id="result" hidden>
+<section aria-label="Display controls"><label>Sensor <select id="sensor"></select></label>
+<label>Time <input id="time" type="range" min="0" max="255" value="0"></label> <output id="timestamp"></output>
+<label>Ensemble member <select id="member"></select></label></section>
+<div class="grid">
+<section><h2>Wind at selected time</h2><p>m/s · outlined cells were observed</p><canvas id="field" width="370" height="330" aria-label="Reconstructed field map"></canvas><p id="field-range"></p></section>
+<section><h2>Marginal uncertainty</h2><p>Standard deviation (m/s)</p><canvas id="sigma" width="370" height="330" aria-label="Predictive standard deviation map"></canvas><p id="sigma-range"></p></section>
+<section><h2>Sensor history</h2><p>m/s · mean and 90% marginal interval</p><canvas id="trace" width="540" height="240" aria-label="Sensor history with predictive interval"></canvas></section>
+<section><h2>Power spectral density</h2><p>Conditional mean · log₁₀ [(m/s)²/Hz]</p><canvas id="psd" width="540" height="240" aria-label="Power spectral density"></canvas></section>
+<section><h2>Temporal autocorrelation</h2><p>Conditional mean · lag in seconds</p><canvas id="acf" width="540" height="240" aria-label="Temporal autocorrelation"></canvas></section>
+<section><h2>Spatial correlation</h2><p>Reconstructed mean · sensor index on both axes · −1 to 1</p><canvas id="corr" width="370" height="330" aria-label="Spatial correlation matrix"></canvas></section>
+</div>
+<section><h2>Run provenance</h2><p id="provenance"></p><p>Fixed sensor geometry. Intervals are Gaussian marginals fitted on synthetic training-origin data. Draws use an approximate phase sampler.</p></section>
+</div></main></body></html>
